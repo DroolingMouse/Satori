@@ -2,7 +2,7 @@
   "name": "zhidao-demo",
   "version": "0.1.0",
   "private": true,
-  "description": "知道 —— 面向有明确目标自学者的 AI 学习路径规划与学习辅助工具（黑客松 Demo）",
+  "description": "看山知山 —— 面向有自学意愿的自学者的 AI 学习路径规划与学习辅助工具（黑客松 Demo）",
   "type": "module",
   "scripts": {
     "start": "node server/index.js",
